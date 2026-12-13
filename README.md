@@ -96,13 +96,29 @@ The project_functions.py module contains functions that reduce repeated code.
 
 ## Adding Fresh Data
 
-A new data release should be placed inside data/raw/ without modifying or replacing the original dataset.
+Following the instructor's guidance, the 2026
+records were used as the fresh data.
 
-Update the file locations and applicable years in the settings cells of the cleaning and story notebooks.
+The records were extracted from the original
+dataset and saved as data/raw/auto_theft_2026.csv.
 
-Run the exploration, cleaning and story notebooks again. Check the updated key numbers and revise the written interpretations and conclusions where necessary.
+The original dataset was preserved.
 
-Only complete calendar years with matching population estimates should be used for the annual rate comparison.
+The 2026 records were excluded from the baseline
+before being added back to avoid double counting.
+
+The project was rerun using the updated settings.
+
+Two clean datasets are produced:
+
+- combined_data.csv: Population-adjusted analysis
+  for 2021 to 2025.
+- annual_theft.csv: Reported theft counts for
+  2021 to 2026.
+
+The 2026 data represents an incomplete year
+and does not have a matching population estimate.
+
 
 ## Main Findings
 
